@@ -4,15 +4,15 @@
 
 export const INFOS_TIRAGE = {
   titre_entete: 'Dernier tirage €Millions enregistré :',
-  numero_et_date: 'N° 2002 – vendredi 27/11/2026',
-  boules: ['12', '17', '26', '34', '38'],
-  etoiles: ['05', '09'],
-  rang: 'Rang : 103 866 948',
-  gagnants: '6 gagnants à 5+1',
-  gain_montant: 'Gain de 110 078 €',
+  numero_et_date: 'N° 2003 – mardi 01/12/2026',
+  boules: ['10', '14', '15', '17', '23'],
+  etoiles: ['08', '12'],
+  rang: 'Rang : 92 053 296',
+  gagnants: '3 gagnants à 5+1',
+  gain_montant: 'Gain de 178 977 €',
   gain_lieu: 'remporté en Europe dont 1 en France',
-  my_million: 'My Million N° 4 049 170',
-  prochain_date: 'Prochain Tirage : mardi 01/12/2026',
-  prochain_jackpot: 'Jackpot de 68 000 000 €',
+  my_million: 'My Million N° 927 381',
+  prochain_date: 'Prochain Tirage : vendredi 04/12/2026',
+  prochain_jackpot: 'Jackpot exceptionnel de 130 000 000 €',
 };
 
