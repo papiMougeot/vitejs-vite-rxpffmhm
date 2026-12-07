@@ -1,18 +1,19 @@
 // ============================================================
 // TIRAGES EUROMILLIONS - Base compacte pour StackBlitz
 // ============================================================
-// Dernier tirage : N°2003 du 01/12/2026
-// Total : 2003 tirages
+// Dernier tirage : N°2004 du 04/12/2026
+// Total : 2004 tirages
 // Format : [n1, n2, n3, n4, n5, e1, e2] (ordre croissant)
 // Ordre : du plus recent (index 0) au plus ancien
 // Source : colonnes L et M du fichier FDJ (boules triees)
 // ============================================================
 
 // Numero du tirage le plus recent (index 0 du tableau)
-export const DERNIER_NUMERO = 2003;
+export const DERNIER_NUMERO = 2004;
 
 // Chaque ligne : [boule1, boule2, boule3, boule4, boule5, etoile1, etoile2]
 export const H: number[][] = [
+  [2,10,16,36,50,9,10],
   [10,14,15,17,23,8,12],
   [12,17,26,34,38,5,9],
   [3,5,37,44,49,5,6],
