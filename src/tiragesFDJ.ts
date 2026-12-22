@@ -1,18 +1,19 @@
 // ============================================================
 // TIRAGES EUROMILLIONS - Base compacte pour StackBlitz
 // ============================================================
-// Dernier tirage : N°2007 du 15/12/2026
-// Total : 2007 tirages
+// Dernier tirage : N°2008 du 18/12/2026
+// Total : 2008 tirages
 // Format : [n1, n2, n3, n4, n5, e1, e2] (ordre croissant)
 // Ordre : du plus recent (index 0) au plus ancien
 // Source : colonnes L et M du fichier FDJ (boules triees)
 // ============================================================
 
 // Numero du tirage le plus recent (index 0 du tableau)
-export const DERNIER_NUMERO = 2007;
+export const DERNIER_NUMERO = 2008;
 
 // Chaque ligne : [boule1, boule2, boule3, boule4, boule5, etoile1, etoile2]
 export const H: number[][] = [
+  [34,36,42,44,48,2,6],
   [11,19,25,43,50,2,6],
   [22,25,32,37,39,3,4],
   [11,22,24,26,36,5,8],
